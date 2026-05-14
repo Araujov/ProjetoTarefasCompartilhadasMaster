@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
-import 'screens/menu_screen.dart';
 import 'screens/login_screen.dart';
 
-void main() => runApp(const EscolaConectadaApp());
+void main() => runApp(const TarefasCompartilhadasApp());
 
-class EscolaConectadaApp extends StatelessWidget {
-  const EscolaConectadaApp({super.key});
+class TarefasCompartilhadasApp extends StatelessWidget {
+  const TarefasCompartilhadasApp({super.key});
 
   @override
   Widget build(BuildContext context) {

@@ -1,5 +1,5 @@
-name: app_escola_conectada
-description: App didatico Flutter para comunicacao escolar.
+name: app_tarefas_compartilhadas
+description: App Flutter para tarefas compartilhadas.
 publish_to: 'none'
 version: 1.0.0+1
 environment:
